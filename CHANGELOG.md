@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/openhandlehq/openhandle-typescript/compare/v1.2.11...v1.2.12) (2026-11-28)
+
+
+### Features
+
+* sync API contract ([1e07030](https://github.com/openhandlehq/openhandle-typescript/commit/1e07030e087129b2da3475ce27381ddf108b1420))
+* sync SDK source ([edee751](https://github.com/openhandlehq/openhandle-typescript/commit/edee75179ed41544c2ad28169c63d20191b286ca))
+
 ## [1.2.11](https://github.com/openhandlehq/openhandle-typescript/compare/v1.2.10...v1.2.11) (2026-11-23)
 
 

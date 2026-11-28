@@ -2127,7 +2127,8 @@ export interface paths {
         };
         /**
          * Search suggestions
-         * @description Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.
+         * @deprecated
+         * @description Deprecated: X removed its search suggestions in November 2026. This operation answers HTTP 410 with UPSTREAM_DISCONTINUED and has no replacement. Use search users for profile lookups. Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.
          */
         get: operations["Twitter_search_suggestions_list"];
         put?: never;
@@ -5757,6 +5758,10 @@ export interface components {
             presentation: components["schemas"]["TwitterNotePresentation"] | null;
             preview: components["schemas"]["TwitterRichText"] | null;
             shortTitle: string | null;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending the note summary in November 2026. It is always null. Read the note text from preview.
+             */
             summary: components["schemas"]["TwitterRichText"] | null;
             title: string | null;
             /** Format: uri */
@@ -5812,6 +5817,10 @@ export interface components {
         TwitterImage: {
             altText: string | null;
             height: number | null;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. It is always null.
+             */
             isNft: boolean | null;
             role: string | null;
             shape: string | null;
@@ -6063,8 +6072,16 @@ export interface components {
             externalUrl: string | null;
             extracted: components["schemas"]["TwitterExtracted"];
             handle: string;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. It is always null.
+             */
             hasCustomTimelines: boolean | null;
             id: string;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. It is always null.
+             */
             isLifelineInstitution: boolean | null;
             isPrivate: boolean | null;
             isSuspended: boolean | null;
@@ -6079,6 +6096,10 @@ export interface components {
             url: string;
             verification: components["schemas"]["TwitterVerification"];
             visibility: components["schemas"]["TwitterVisibility"];
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. Every field inside is always null.
+             */
             withheld: components["schemas"]["TwitterWithheld"];
         };
         TwitterProfileEntities: {
@@ -6110,8 +6131,16 @@ export interface components {
             externalUrl: string | null;
             extracted: components["schemas"]["TwitterExtracted"];
             handle: string | null;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. It is always null.
+             */
             hasCustomTimelines: boolean | null;
             id: string | null;
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. It is always null.
+             */
             isLifelineInstitution: boolean | null;
             isPrivate: boolean | null;
             isSuspended: boolean | null;
@@ -6126,6 +6155,10 @@ export interface components {
             url: string | null;
             verification: components["schemas"]["TwitterVerification"];
             visibility: components["schemas"]["TwitterVisibility"];
+            /**
+             * @deprecated
+             * @description Deprecated: X stopped sending this in November 2026. Every field inside is always null.
+             */
             withheld: components["schemas"]["TwitterWithheld"];
         };
         TwitterPromotion: {
